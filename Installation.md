@@ -105,4 +105,10 @@ After doing this once, Windows will remember your choice and won’t show the wa
 On first launch, the application will request your **Google Gemini API key**.  
 It will be stored securely.
 
+🔑 How to Get a Gemini API Key
+Go to Google AI Studio
+Visit https://aistudio.google.com/ and log in with your Google account.
+Generate Your API Key
+In Google AI Studio, navigate to the API Keys section and click "Create API Key". A free API key will be issued to you.
+
 ---
