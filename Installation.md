@@ -106,12 +106,12 @@ On first launch, the application will request your **Google Gemini API key**.
 It will be stored securely.
 
 🔑 How to Get a Gemini API Key
+
 Go to Google AI Studio
 Visit https://aistudio.google.com/ and log in with your Google account.
-Generate Your API Key
 
 In Google AI Studio, navigate to the API Keys section and click "Create API Key".
-<img width="1287" height="62" alt="Capture d’écran 2025-08-16 à 12 23 04" src="https://github.com/user-attachments/assets/8b0929a3-d509-4809-98f0-16fe16d28813" />
+<img alt="Capture d’écran 2025-08-16 à 12 23 04" src="https://github.com/user-attachments/assets/8b0929a3-d509-4809-98f0-16fe16d28813" />
 
  A free API key will be issued to you.
 
