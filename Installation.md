@@ -1,14 +1,14 @@
-## 1. External Dependency: FFmpeg (Required)
+# 1. External Dependency: FFmpeg (Required)
 
 For audio conversion and playback, this application requires FFmpeg to be installed on your system.
 
-### **macOS**
+## **macOS**
 Install via [Homebrew](https://brew.sh/):
 ```bash
 brew install ffmpeg
 ```
 
-### **Linux**
+## **Linux**
 Most distributions provide FFmpeg in their package manager:
 ```bash
 sudo apt install ffmpeg        # Debian/Ubuntu
@@ -16,7 +16,7 @@ sudo dnf install ffmpeg        # Fedora
 sudo pacman -S ffmpeg          # Arch
 ```
 
-### **Windows (Detailed Guide)**
+## **Windows (Detailed Guide)**
 
 1. **Download FFmpeg**  
    Go to the official FFmpeg build page:  
@@ -54,7 +54,7 @@ sudo pacman -S ffmpeg          # Arch
 
 ---
 
-## 2. Installing the Application
+# 2. Installing the Application
 
 1. Go to the **Releases** page.
 2. Download the latest archive for your system:
@@ -100,7 +100,7 @@ After doing this once, Windows will remember your choice and won’t show the wa
 
 ---
 
-## First Launch: API Key
+# First Launch: API Key
 
 On first launch, the application will request your **Google Gemini API key**.  
 It will be stored securely.
