@@ -1,5 +1,3 @@
-# 📦 Installation
-
 ## 1. External Dependency: FFmpeg (Required)
 
 For audio conversion and playback, this application requires FFmpeg to be installed on your system.
